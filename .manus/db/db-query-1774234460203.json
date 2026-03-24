@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE housing_listings (id int AUTO_INCREMENT PRIMARY KEY, title varchar(500) NOT NULL, description text NOT NULL, propertyType enum('room','studio','apartment','house','shared') NOT NULL DEFAULT 'room', pricePerWeek int NOT NULL, suburb varchar(200) NOT NULL, address text, bedrooms int DEFAULT 1, bathrooms int DEFAULT 1, imageUrls json, contactName varchar(200) NOT NULL, contactPhone varchar(50), contactEmail varchar(320), authorId int, status enum('pending','approved','rejected','expired') NOT NULL DEFAULT 'pending', featured boolean NOT NULL DEFAULT false, availableFrom timestamp NULL, createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, updatedAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4V3CTybaLCVqUr2.root --database Ncs4xjUb5BjvcrQ7BssCnb --execute CREATE TABLE housing_listings (id int AUTO_INCREMENT PRIMARY KEY, title varchar(500) NOT NULL, description text NOT NULL, propertyType enum('room','studio','apartment','house','shared') NOT NULL DEFAULT 'room', pricePerWeek int NOT NULL, suburb varchar(200) NOT NULL, address text, bedrooms int DEFAULT 1, bathrooms int DEFAULT 1, imageUrls json, contactName varchar(200) NOT NULL, contactPhone varchar(50), contactEmail varchar(320), authorId int, status enum('pending','approved','rejected','expired') NOT NULL DEFAULT 'pending', featured boolean NOT NULL DEFAULT false, availableFrom timestamp NULL, createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, updatedAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1798
+}

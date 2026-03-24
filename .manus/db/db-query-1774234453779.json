@@ -1,0 +1,13 @@
+{
+  "query": "SELECT COUNT(*) as cnt FROM information_schema.tables WHERE table_name IN ('housing_listings', 'job_listings') AND table_schema = DATABASE();",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4V3CTybaLCVqUr2.root --database Ncs4xjUb5BjvcrQ7BssCnb --execute SELECT COUNT(*) as cnt FROM information_schema.tables WHERE table_name IN ('housing_listings', 'job_listings') AND table_schema = DATABASE();",
+  "rows": [
+    {
+      "cnt": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "cnt\n0\n",
+  "stderr": "",
+  "execution_time_ms": 1573
+}

@@ -1,0 +1,12 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS `job_listings` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`title` varchar(500) NOT NULL,\n\t`company` varchar(300),\n\t`description` text NOT NULL,\n\t`jobType` enum('full_time','part_time','casual','internship','volunteer') NOT NULL DEFAULT 'part_time',\n\t`location` varchar(300),\n\t`salary` varchar(200),\n\t`contactInfo` text,\n\t`sourceType` enum('manual','facebook_sync','external') NOT NULL DEFAULT 'manual',\n\t`sourceUrl` text,\n\t`sourcePostId` varchar(200),\n\t`authorId` int,\n\t`status` enum('active','expired','removed') NOT NULL DEFAULT 'active',\n\t`tags` json DEFAULT ('[]'),\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\t`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n\tCONSTRAINT `job_listings_id` PRIMARY KEY(`id`)\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4V3CTybaLCVqUr2.root --database Ncs4xjUb5BjvcrQ7BssCnb --execute CREATE TABLE IF NOT EXISTS `job_listings` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`title` varchar(500) NOT NULL,\n\t`company` varchar(300),\n\t`description` text NOT NULL,\n\t`jobType` enum('full_time','part_time','casual','internship','volunteer') NOT NULL DEFAULT 'part_time',\n\t`location` varchar(300),\n\t`salary` varchar(200),\n\t`contactInfo` text,\n\t`sourceType` enum('manual','facebook_sync','external') NOT NULL DEFAULT 'manual',\n\t`sourceUrl` text,\n\t`sourcePostId` varchar(200),\n\t`authorId` int,\n\t`status` enum('active','expired','removed') NOT NULL DEFAULT 'active',\n\t`tags` json DEFAULT ('[]'),\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\t`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n\tCONSTRAINT `job_listings_id` PRIMARY KEY(`id`)\n);",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your TiDB version for the right syntax to use line 15 column 27 near \"'[]'),",
+    "\t`createdAt` timestamp NOT NULL DEFAULT (now()),",
+    "\t`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,",
+    "\tCONSTRAINT `job_listings_id` PRIMARY KEY(`id`)",
+    ")\""
+  ]
+}

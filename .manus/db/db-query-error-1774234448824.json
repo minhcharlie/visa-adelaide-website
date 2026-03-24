@@ -1,0 +1,17 @@
+{
+  "query": "CREATE TABLE `housing_listings` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`title` varchar(500) NOT NULL,\n\t`description` text NOT NULL,\n\t`propertyType` enum('room','studio','apartment','house','shared') NOT NULL DEFAULT 'room',\n\t`pricePerWeek` int NOT NULL,\n\t`suburb` varchar(200) NOT NULL,\n\t`address` text,\n\t`bedrooms` int DEFAULT 1,\n\t`bathrooms` int DEFAULT 1,\n\t`imageUrls` json DEFAULT ('[]'),\n\t`contactName` varchar(200) NOT NULL,\n\t`contactPhone` varchar(50),\n\t`contactEmail` varchar(320),\n\t`authorId` int,\n\t`status` enum('pending','approved','rejected','expired') NOT NULL DEFAULT 'pending',\n\t`featured` boolean NOT NULL DEFAULT false,\n\t`availableFrom` timestamp NULL,\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\t`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n\tCONSTRAINT `housing_listings_id` PRIMARY KEY(`id`)\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4V3CTybaLCVqUr2.root --database Ncs4xjUb5BjvcrQ7BssCnb --execute CREATE TABLE `housing_listings` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`title` varchar(500) NOT NULL,\n\t`description` text NOT NULL,\n\t`propertyType` enum('room','studio','apartment','house','shared') NOT NULL DEFAULT 'room',\n\t`pricePerWeek` int NOT NULL,\n\t`suburb` varchar(200) NOT NULL,\n\t`address` text,\n\t`bedrooms` int DEFAULT 1,\n\t`bathrooms` int DEFAULT 1,\n\t`imageUrls` json DEFAULT ('[]'),\n\t`contactName` varchar(200) NOT NULL,\n\t`contactPhone` varchar(50),\n\t`contactEmail` varchar(320),\n\t`authorId` int,\n\t`status` enum('pending','approved','rejected','expired') NOT NULL DEFAULT 'pending',\n\t`featured` boolean NOT NULL DEFAULT false,\n\t`availableFrom` timestamp NULL,\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\t`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n\tCONSTRAINT `housing_listings_id` PRIMARY KEY(`id`)\n);",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your TiDB version for the right syntax to use line 11 column 32 near \"'[]'),",
+    "\t`contactName` varchar(200) NOT NULL,",
+    "\t`contactPhone` varchar(50),",
+    "\t`contactEmail` varchar(320),",
+    "\t`authorId` int,",
+    "\t`status` enum('pending','approved','rejected','expired') NOT NULL DEFAULT 'pending',",
+    "\t`featured` boolean NOT NULL DEFAULT false,",
+    "\t`availableFrom` timestamp NULL,",
+    "\t`createdAt` timestamp NOT NULL DEFAULT (now()),",
+    "\t`updatedAt` timestamp NOT NULL D"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "query": "SHOW TABLES;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4V3CTybaLCVqUr2.root --database Ncs4xjUb5BjvcrQ7BssCnb --execute SHOW TABLES;",
+  "rows": [
+    {
+      "Tables_in_Ncs4xjUb5BjvcrQ7BssCnb": "__drizzle_migrations"
+    },
+    {
+      "Tables_in_Ncs4xjUb5BjvcrQ7BssCnb": "event_rsvps"
+    },
+    {
+      "Tables_in_Ncs4xjUb5BjvcrQ7BssCnb": "events"
+    },
+    {
+      "Tables_in_Ncs4xjUb5BjvcrQ7BssCnb": "fb_sync_logs"
+    },
+    {
+      "Tables_in_Ncs4xjUb5BjvcrQ7BssCnb": "news_articles"
+    },
+    {
+      "Tables_in_Ncs4xjUb5BjvcrQ7BssCnb": "users"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_Ncs4xjUb5BjvcrQ7BssCnb\n__drizzle_migrations\nevent_rsvps\nevents\nfb_sync_logs\nnews_articles\nusers\n",
+  "stderr": "",
+  "execution_time_ms": 1646
+}

@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE job_listings (id int AUTO_INCREMENT PRIMARY KEY, title varchar(500) NOT NULL, company varchar(300), description text NOT NULL, jobType enum('full_time','part_time','casual','internship','volunteer') NOT NULL DEFAULT 'part_time', location varchar(300), salary varchar(200), contactInfo text, sourceType enum('manual','facebook_sync','external') NOT NULL DEFAULT 'manual', sourceUrl text, sourcePostId varchar(200), authorId int, status enum('active','expired','removed') NOT NULL DEFAULT 'active', tags json, createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, updatedAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4V3CTybaLCVqUr2.root --database Ncs4xjUb5BjvcrQ7BssCnb --execute CREATE TABLE job_listings (id int AUTO_INCREMENT PRIMARY KEY, title varchar(500) NOT NULL, company varchar(300), description text NOT NULL, jobType enum('full_time','part_time','casual','internship','volunteer') NOT NULL DEFAULT 'part_time', location varchar(300), salary varchar(200), contactInfo text, sourceType enum('manual','facebook_sync','external') NOT NULL DEFAULT 'manual', sourceUrl text, sourcePostId varchar(200), authorId int, status enum('active','expired','removed') NOT NULL DEFAULT 'active', tags json, createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, updatedAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1764
+}
